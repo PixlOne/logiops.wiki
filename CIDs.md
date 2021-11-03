@@ -2,11 +2,11 @@ Here's a list of control IDs and their corresponding functions.
 
 **NOTE:** This is not an exhaustive list and some of these control IDs share similar functions. Further research may be required. 
 
-| Control ID | Function               |
-|------------|------------------------|
+| Control ID | Function               | Notes |
+|------------|------------------------|-------|
 | 0x0050     | Left Mouse Button      |
 | 0x0051     | Right Mouse Button     |
-| 0x0052     | Middle Mouse Button    |
+| 0x0052     | Middle Mouse Button    | May be a gesture button on some mice (see [#275](https://github.com/PixlOne/logiops/issues/275)) |
 | 0x0053     | Back Button            |
 | 0x0054     | Back Button            |
 | 0x0056     | Forward Button         |
