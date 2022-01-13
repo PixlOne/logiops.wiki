@@ -155,6 +155,8 @@ This mode does nothing. The `action` field is ignored when this mode is used. Th
 This mode presses and releases an action when the gesture button is released. This gesture is not compatible with scroll wheels.
 ##### OnInterval
 This mode presses and releases an action after the mouse is moved every n pixels (where n is the integer field `interval`). This gesture is compatible with scroll wheels.
+##### OnThreshold
+Activates once the `threshold` is met, and never again.
 ##### Axis
 This mode maps a gesture movement to an axis. The axis is defined as a string (e.g. "REL_WHEEL") in the `axis` field and the multiplier for its movement is defined in the `axis_multiplier` field. For a list of axis strings, refer to [linux/input-event-codes.h](https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h). This gesture is compatible with scroll wheels.
 
