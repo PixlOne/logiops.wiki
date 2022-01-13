@@ -1,6 +1,6 @@
-# DISCALIMER: The configuration file is a work in progress and is subject to change.
-
 Logid uses a standard libconfig-style config file stored in `/etc/logid.cfg` by default (although you launch logid with the -c option to change it).
+
+The config style may change in the future, however backwards-compatibility will be maintained.
 
 For a sample config, see [logid.example.cfg](https://github.com/PixlOne/logiops/blob/master/logid.example.cfg).
 
