@@ -65,3 +65,4 @@ Here's a list of control IDs and their corresponding functions.
 | 0x00f6     | F key                  |
 | 0x00fd     | Mouse Sensitivity?     |
 | 0x00fe     | Home                   |
+| 0x01a0     | Thumb Pad              |
